@@ -6,7 +6,7 @@ import Agendamento.java.spring.entity.Agendamento;
 import Agendamento.java.spring.entity.StatusAgendamento;
 import Agendamento.java.spring.mapper.AgendamentoMapper;
 import Agendamento.java.spring.repository.AgendamentoRepository;
-import Agendamento.java.spring.exception.BusinessException;
+import Agendamento.java.spring.shared.exception.BusinessException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
