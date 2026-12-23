@@ -11,7 +11,7 @@ public class FakeIAClient implements IAClient {
     @Override
     public ClassificacaoIA classificar(String sintomas) {
         String s = sintomas.toLowerCase();
-        if (s.contains("dor no peito") || s.contains("falta de ar")) {
+        if (s.contains("dor no peito") || s.contains("falta de ar") || s.contains("hemorragia")){
             return new ClassificacaoIA("URGENTE", "Cardiologia");
         }
         return new ClassificacaoIA("ELETIVO", "Clínico Geral");
